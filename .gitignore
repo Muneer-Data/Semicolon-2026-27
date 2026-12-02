@@ -1,0 +1,118 @@
+# ==============================================================================
+# Semicolon Cohort 33 Workspace .gitignore
+# ==============================================================================
+
+# --- Environment & Secrets (NEVER commit) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.jks
+*credentials*
+*secret*
+secrets/
+
+# --- Java ---
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+replay_pid*
+target/
+build/
+out/
+bin/
+.gradle/
+.mvn/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+eggs/
+.eggs/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+.Python
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+*.ipynb_checkpoints
+
+# --- C / C++ / General Compiled Artifacts ---
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.dylib
+
+# --- Databases & Local Data ---
+*.db
+*.sqlite
+*.sqlite3
+*.sql.gz
+*.dump
+
+# --- Logs & Temporary Files ---
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+*.swp
+*.swo
+*~
+.#*
+\#*#
+
+# --- IDEs & Editors ---
+.idea/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+.metadata/
+.vscode/*
+!.vscode/extensions.json
+.history/
+*.sublime-workspace
+*.sublime-project
+
+# --- Linux / Kali / OS Files ---
+.Trash-*
+.directory
+.nfs*
+nohup.out
+.DS_Store
+Thumbs.db
+Desktop.ini
